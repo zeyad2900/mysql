@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="900" viewBox="0 0 1240 900">
+<rect width="1240" height="900" fill="#ffffff"/>
+<text x="620" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2937">Part 1 — Musicana Records ERD</text>
+<line x1="300" y1="260" x2="640" y2="260" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="980" y1="260" x2="640" y2="260" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="300" y1="260" x2="300" y2="460" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="297" y1="660" x2="297" y2="460" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="303" y1="660" x2="303" y2="460" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="980" y1="660" x2="640" y2="660" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="300" y1="660" x2="640" y2="660" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="300" y1="260" x2="640" y2="460" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="978.4789396203098" y1="662.5858026454733" x2="638.4789396203098" y2="462.58580264547334" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="981.5210603796902" y1="657.4141973545267" x2="641.5210603796902" y2="457.41419735452666" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="300" y1="260" x2="130" y2="140" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="300" y1="260" x2="290" y2="120" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="300" y1="260" x2="450" y2="140" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="300" y1="260" x2="105" y2="260" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="105" y1="260" x2="62" y2="355" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="105" y1="260" x2="172" y2="362" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="980" y1="260" x2="895" y2="140" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="980" y1="260" x2="1075" y2="140" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="300" y1="660" x2="170" y2="770" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="300" y1="660" x2="430" y2="770" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="980" y1="660" x2="845" y2="775" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="980" y1="660" x2="980" y2="800" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="980" y1="660" x2="1125" y2="775" stroke="#1f2937" stroke-width="1.4"/>
+<rect x="230" y="234" width="140" height="52" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/><text x="300" y="266" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2937">Musician</text>
+<rect x="910" y="234" width="140" height="52" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/><text x="980" y="266" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2937">Instrument</text>
+<rect x="230" y="634" width="140" height="52" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/><text x="300" y="666" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2937">Song</text>
+<rect x="910" y="634" width="140" height="52" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/><text x="980" y="666" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2937">Album</text>
+<polygon points="568,260 640,224 712,260 640,296" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/><text x="640" y="265" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1f2937">Plays</text>
+<polygon points="228,460 300,424 372,460 300,496" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/><text x="300" y="465" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1f2937">Performs</text>
+<polygon points="568,660 640,624 712,660 640,696" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/><text x="640" y="665" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1f2937">Contains</text>
+<polygon points="568,460 640,424 712,460 640,496" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/><text x="640" y="465" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1f2937">Produces</text>
+<ellipse cx="130" cy="140" rx="44" ry="21" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/><text x="130" y="145" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2937" text-decoration="underline">ID</text>
+<ellipse cx="290" cy="120" rx="44" ry="21" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/><text x="290" y="125" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2937">name</text>
+<ellipse cx="450" cy="140" rx="44" ry="21" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/><text x="450" y="145" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2937">phone</text>
+<ellipse cx="105" cy="260" rx="50.199999999999996" ry="21" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/><text x="105" y="265" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2937">address</text>
+<ellipse cx="62" cy="355" rx="45.599999999999994" ry="21" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/><text x="62" y="360" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2937">street</text>
+<ellipse cx="172" cy="362" rx="44" ry="21" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/><text x="172" y="367" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2937">city</text>
+<ellipse cx="895" cy="140" rx="44" ry="21" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/><text x="895" y="145" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2937" text-decoration="underline">name</text>
+<ellipse cx="1075" cy="140" rx="64" ry="21" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/><text x="1075" y="145" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2937">musicalKey</text>
+<ellipse cx="170" cy="770" rx="44" ry="21" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/><text x="170" y="775" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2937" text-decoration="underline">title</text>
+<ellipse cx="430" cy="770" rx="45.599999999999994" ry="21" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/><text x="430" y="775" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2937">author</text>
+<ellipse cx="845" cy="775" rx="50.199999999999996" ry="21" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/><text x="845" y="780" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2937" text-decoration="underline">albumId</text>
+<ellipse cx="980" cy="800" rx="44" ry="21" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/><text x="980" y="805" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2937">title</text>
+<ellipse cx="1125" cy="775" rx="77.8" ry="21" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/><text x="1125" y="780" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2937">copyrightDate</text>
+<text x="390.0" y="280.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#b91c1c">M</text>
+<text x="890.0" y="252.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#b91c1c">N</text>
+<text x="286.0" y="312.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#b91c1c">M</text>
+<text x="314.0" y="620.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#b91c1c">N</text>
+<text x="890.0" y="652.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#b91c1c">1</text>
+<text x="390.0" y="680.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#b91c1c">N</text>
+<text x="354.3" y="314.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#b91c1c">1</text>
+<text x="925.7" y="617.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#b91c1c">N</text>
+<line x1="40" y1="836" x2="1200" y2="836" stroke="#d1d5db"/><text x="40" y="858" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#374151"><tspan text-decoration="underline">underlined</tspan> = primary key   •   double line = total participation (every Song has ≥ 1 performer, every Album has exactly 1 producer)   •   address is composite (street, city)</text><text x="40" y="878" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#374151">Album.title is also unique (alternate key)   •   a Song appears on at most one Album (1 : N)   •   the producer of an Album is a Musician (1 : N).</text>
+</svg>
